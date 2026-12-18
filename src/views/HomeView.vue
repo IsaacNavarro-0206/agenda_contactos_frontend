@@ -1,9 +1,11 @@
 <script setup lang="ts">
-import TheWelcome from '../components/TheWelcome.vue'
+import AppLayout from '@/components/AppLayout.vue'
+import ContactList from '@/features/contacts/components/ContactList.vue'
 </script>
 
 <template>
-  <main>
-    <TheWelcome />
-  </main>
+  <AppLayout>
+    <h1 class="mb-8 text-center text-4xl font-bold">Mis contactos</h1>
+    <ContactList />
+  </AppLayout>
 </template>
